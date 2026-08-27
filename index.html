@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>☀️Weather_Forecast Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section>
+      <div class="forecast_Cont">
+        <div class="heading">Nigerian Weather Updates</div>
+
+        <form action="weather_Form">
+          <input
+            class="input_Field"
+            type="text"
+            placeholder="Enter a city" /><br />
+          <button class="btn_F" type="submit">Get Forecast</button>
+        </form>
+        <div class="dataSect">
+          <p class="cityOutput">Lagos</p>
+          <p class="tempOutput">29°</p>
+          <p class="emoji">⛈️</p>
+
+          <p class="condition">Drizzle</p>
+          <p class="status">H:29° | L:26°</p>
+          <div id="datetime" class="datetime"></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
